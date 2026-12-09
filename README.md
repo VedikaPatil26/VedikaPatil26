@@ -1,4 +1,4 @@
-# VedikaPatil26
+
 # Hi, I'm Vedika Yuvraj Patil 👋
 
 ### 💻 Aspiring Software Developer | CSE Student
