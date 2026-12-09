@@ -1,5 +1,5 @@
 
-# Hi, I'm Vedika Yuvraj Patil 👋
+# Hi, I'm Vedika Yuvraj Patil 
 
 ### 💻 Aspiring Software Developer | CSE Student
 
@@ -36,7 +36,7 @@ Currently preparing to showcase my software development projects here. Stay tune
 
 ## 🤝 Connect With Me
 
-- 💼 LinkedIn: YOUR_LINKEDIN_URL
+- 💼 LinkedIn: https://www.linkedin.com/in/vedika-patil-b166ba357
 - 📸 Instagram: https://www.instagram.com/Vedikap_26/
 - 🐙 GitHub: https://github.com/VedikaPatil26
 
