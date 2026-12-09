@@ -13,13 +13,13 @@
 ## 🛠️ Tech Stack
 
 *Programming Languages*
-- Java
+- Java | javascript | python
 
 *Web Technologies*
-- HTML | CSS | JavaScript
+- HTML | CSS 
 
 *Database*
-- SQL | MySQL
+- SQL | MySQL | Databasc
 
 *Tools*
 - Git | GitHub | VS Code
